@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/neon-cube.svg" width="100%" alt="Raghavi animated neon banner"/>
+<img src="./assets/raghavi-banner.gif" width="100%" alt="Raghavi animated neon banner"/>
 
 <a href="https://rsraghavisankar-hue.github.io/">
   <img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-Explore-55F6E7?style=for-the-badge&labelColor=080B12"/>
